@@ -1,0 +1,7 @@
+id,user_id,name,secret,provider,redirect,personal_access_client,password_client,revoked,created_at,updated_at
+1,,Laravel Personal Access Client,3Ra9C7xjPpKLUqo3TephyaBj3HvslRviPc5Guiln,,http://localhost,1,0,0,2023-04-21 04:56:27,2023-04-21 04:56:27
+2,,Laravel Password Grant Client,Lci5cbJ7TKuJ6oeJqpkRzasx0Ww1znHoRknl1Itr,users,http://localhost,0,1,0,2023-04-21 04:56:28,2023-04-21 04:56:28
+3,,Laravel Personal Access Client,hzFjsG383IMfSFG1YdIcDlHW2ZWAVYYd1hoLKMKH,,http://localhost,1,0,0,2023-04-21 04:57:06,2023-04-21 04:57:06
+4,,Laravel Password Grant Client,KnmzZoXAgKbE288raMk97fnv2cPEW5uSHmFks19n,users,http://localhost,0,1,0,2023-04-21 04:57:07,2023-04-21 04:57:07
+5,,Laravel Personal Access Client,Rssjz7Hi85IFMYJhymNGb5iXwKMC1zMzYPy92uTQ,,http://localhost,1,0,0,2023-05-02 06:03:01,2023-05-02 06:03:01
+6,,Laravel Password Grant Client,8gcgajIecsva3LkzClgd1MLY4j5JZgXUhnCTKSGC,users,http://localhost,0,1,0,2023-05-02 06:03:03,2023-05-02 06:03:03

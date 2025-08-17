@@ -1,0 +1,104 @@
+ID,Category,Description
+143,BP-1,Bundling Items
+144,C-BOL,Cosmetics - Baby Oil
+145,C-BPR,Cosmetics - Baby Powder
+146,C-COL,Cosmetics - Cologne
+148,C-SOA,Cosmetics - Beauty Soap
+149,D-BS,Toiletries - Bath Soap
+150,D-COT,Household - Cotton
+151,D-DBR,Household - Laundry Bar
+152,D-DIF,Household - Bleach (Disinfectant)
+153,D-DL,Household - Dishwashing Liquid
+154,D-DP,Household - Diswashing Paste
+155,D-DPR,Household - Detergent Powder
+156,D-FC,Household - Fabric Conditioner
+157,D-FWX,Household - Floor Wax
+158,D-HTW,Household - Tableware
+159,D-LQD DET,Household - Liquid Detergent
+160,D-TBH,Toiletries - Toothbrush
+161,D-TPE,Toiletries - Toothpaste
+162,D-TPR,Toiletries - Toilet Paper
+163,D-WP,Household - Wipes
+164,G-BAK,Flour - Baking Powder
+166,G-BEA,Canned Goods - Pork & Beans
+167,G-BEV,Beverages - Carbonated Drinks
+168,G-BGM,Confectioneries - Bubble Gum
+169,G-BIS,Biscuits - Sandwich
+170,G-BP,Condiments - Black Pepper
+171,G-BS,Preserved Foods - Beans
+173,G-CAN,Confectioneries - Candies
+175,G-CBF,Canned Goods - Corned Beef
+176,G-CCK,Snacks - Cake Bars
+178,G-CHE,Spread - Cheese
+179,G-CK,Biscuits - Cookies
+180,G-CKO,Confectioneries - Chocolate
+182,G-CLF,Canned Goods - Chicken Loaf
+183,G-CM,Canned Goods - Canned Meat
+184,G-CMK,Dairy - Condensed Milk
+185,G-CN,Canned Goods - Carne Norte
+186,G-CO,Coffee - Mixed Coffee
+187,G-COC,Canned Goods - Fruits
+188,G-COF,Coffee - Pure Coffee
+190,G-CP,Noodles - Cup Noodles
+191,G-CPD,Condiments - Chili Powder
+193,G-CRE,Condiments - All Purpose Cream
+195,G-ED,Beverages - Energy Drinks
+196,G-EMK,Dairy - Evaporated Milk
+197,G-GPS,Preserved Foods - Green Peas
+198,G-HC,Flour - Hot Cake
+199,G-HDS,Beverages - Health Drinks
+201,G-LM,Canned Goods - Luncheon Meat
+202,G-LO,Confectioneries - Lollipop
+203,G-LSD,Spread - Liver Spread
+204,G-MAC,Pasta - Macaroni
+205,G-MAR,Spread - Margarine
+206,G-MIN,Beverages - Mineral Water
+207,G-MKR,Canned Goods - Mackerel
+208,G-MLF,Canned Goods - Meat Loaf
+209,G-MUS,Preserved Foods - Mushrooms
+210,G-NM,Noodles - Misua
+211,G-NOO,Noodles - Pouch Noodles
+213,G-PAS,Pasta - Spaghetti
+215,G-PCT,Noodles - Pancit Canton
+216,G-PMK,Dairy - Powdered Milk
+217,G-RAI,Preserved Foods - Raisin
+218,G-RTD,Beverages - Ready To Drink
+220,G-SAL,Condiments - Salt
+221,G-SAN,Spread - Sandwich Spread
+222,G-SAR,Canned Goods - Sardines
+223,G-SAU,Canned Goods - Sausage
+224,G-SCN,Preserved Foods - Sweet Corn
+225,G-SEA,Seasoning - Ready Mix
+227,G-SNA,Snacks - Chips
+228,G-SNT,Snacks - Nuts
+229,G-SOT,Noodles - Sotanghon
+230,G-SS,Condiments - Spaghetti Sauce
+231,G-SSE,Condiments - Soy Sauce
+232,G-ST,Others - Straw
+233,G-TSE,Condiments - Tomato Sauce
+234,G-TUN,Canned Goods - Tuna
+235,G-UBK,Flour - Bread Crumbs
+237,G-WA,Biscuits - Wafer
+238,G-XTB,Others - Trash Bag
+239,L-GN,Liquor - Alcoholic Beverage
+240,L-LI,Liquor - Brandy
+241,L-WN,Liquor - Wine
+242,M-BAN,Medicine - Bandage
+243,M-FAD,Medicine - First Aid
+244,M-MCE,Medicine - Capsule
+245,M-MTT,Medicine - Tablet
+246,NAP-DP,Napkin - Diaper
+247,NAP-PL,Napkin - Panty Liner
+248,NAP-SN,Napkin - Sanitary Napkin
+250,PC-MW,Personal Care - Mouth Wash
+251,TT-HD,Toiletries - Hair Conditioner
+252,TT-SH,Toiletries - Shampoo
+253,G-BLF,Canned Goods - Beef Loaf
+254,G-GBZ,Preserved Foods - Garbanzos
+255,G-MAY,Spread - Mayonnaise
+256,OT-1,Load/Sim
+257,TT-HT,Toiletries - Hair Treatment
+263,C-DEO,Cosmetics - Deodorant
+264,G-C,Dairy - Creamer
+265,G-CDK,Dairy - Powdered Choco
+266,G-CL,Cereals - Cereals

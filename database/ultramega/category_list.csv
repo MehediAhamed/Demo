@@ -1,0 +1,146 @@
+ID,Category,Description
+356,C-ACE,Cosmetics - Acetone
+357,C-AST,Cosmetics - Astringent
+358,C-BOL,Cosmetics - Baby Oil
+359,C-BPR,Cosmetics - Baby Powder
+360,C-CCM,Cosmetics - Facial Cream
+361,C-COL,Cosmetics - Cologne
+362,C-DEO,Cosmetics - Deodorant
+365,C-HG,Cosmetics - Hair Gel/Wax
+367,C-SOA,Cosmetics - Beauty Soap
+368,C-YLN,Cosmetics - Skin Lotion
+369,D-ALC,Household - Rubbing Alcohol
+370,D-BS,Toiletries - Bath Soap
+371,D-CAN,Household - Candle
+373,D-COT,Household - Cotton
+374,D-DBR,Household - Laundry Bar
+375,D-DIF,Household - Bleach (Disinfectant)
+376,D-DL,Household - Dishwashing Liquid
+377,D-DP,Household - Diswashing Paste
+378,D-DPR,Household - Detergent Powder
+379,D-FC,Household - Fabric Conditioner
+380,D-FWX,Household - Floor Wax
+381,D-HTW,Household - Tableware
+382,D-LQD DET,Household - Liquid Detergent
+383,D-MCL,Household - Insectiside
+384,D-MTC,Household - Matches
+390,D-TBH,Toiletries - Toothbrush
+391,D-TPE,Toiletries - Toothpaste
+392,D-TPK,Household - Tooth Pick
+393,D-TPR,Toiletries - Toilet Paper
+394,D-WP,Household - Wipes
+395,G-BAK,Flour - Baking Powder
+396,G-BAT,Biscuits - Assorted
+397,G-BEA,Canned Goods - Pork & Beans
+398,G-BEV,Beverages - Carbonated Drinks
+399,G-BG,Condiments - Bagoong
+400,G-BGM,Confectioneries - Bubble Gum
+401,G-BIS,Biscuits - Sandwich
+402,G-BLF,Canned Goods - Beef Loaf
+403,G-BP,Condiments - Black Pepper
+404,G-BS,Preserved Foods - Beans
+405,G-BSS,Biscuits - Sticks
+406,G-C,Dairy - Creamer
+407,G-CAN,Confectioneries - Candies
+408,G-CAT,Condiments - Catsup
+409,G-CBF,Canned Goods - Corned Beef
+410,G-CCK,Snacks - Cake Bars
+411,G-CDK,Dairy - Powdered Choco
+412,G-CHE,Spread - Cheese
+413,G-CK,Biscuits - Cookies
+414,G-CKN,Canned Goods - Corned Chicken
+415,G-CKO,Confectioneries - Chocolate
+416,G-CL,Cereals - Cereals
+417,G-CLF,Canned Goods - Chicken Loaf
+418,G-CM,Canned Goods - Canned Meat
+419,G-CMK,Dairy - Condensed Milk
+420,G-CN,Canned Goods - Carne Norte
+421,G-CO,Coffee - Mixed Coffee
+422,G-COC,Canned Goods - Fruits
+423,G-COF,Coffee - Pure Coffee
+424,G-COL,Condiments - Cooking Oil
+425,G-CORTD,Coffee - Ready to Drink
+426,G-CP,Noodles - Cup Noodles
+427,G-CPD,Condiments - Chili Powder
+428,G-CR,Biscuits - Crackers
+429,G-CRE,Condiments - All Purpose Cream
+430,G-CS,Condiments - Chili Sause
+431,G-ED,Beverages - Energy Drinks
+432,G-EMK,Dairy - Evaporated Milk
+434,G-GPS,Preserved Foods - Green Peas
+435,G-HC,Flour - Hot Cake
+438,G-JUI,Beverages - Powdered Juices
+439,G-LM,Canned Goods - Luncheon Meat
+440,G-LO,Confectioneries - Lollipop
+441,G-LSD,Spread - Liver Spread
+442,G-MAC,Pasta - Macaroni
+443,G-MAR,Spread - Margarine
+444,G-MAY,Spread - Mayonnaise
+445,G-MIN,Beverages - Mineral Water
+446,G-MKR,Canned Goods - Mackerel
+447,G-MLF,Canned Goods - Meat Loaf
+448,G-MM,Confectioneries - Marshmallow
+449,G-MUS,Preserved Foods - Mushrooms
+450,G-NDC,Preserved Foods - Nata/Kaong
+451,G-NM,Noodles - Misua
+452,G-NOO,Noodles - Pouch Noodles
+453,G-OML,Cereals - Oat Meal
+454,G-OY,Condiments - Oyster Sauce
+455,G-PAS,Pasta - Spaghetti
+456,G-PAT,Condiments - Fish Sauce
+457,G-PCT,Noodles - Pancit Canton
+458,G-PLS,Others - Plastic Bag
+459,G-PMK,Dairy - Powdered Milk
+460,G-RAI,Preserved Foods - Raisin
+461,G-RCE,Others - Rice
+462,G-RTD,Beverages - Ready To Drink
+463,G-SA,Condiments - Sarsa Sauce
+464,G-SAL,Condiments - Salt
+465,G-SAN,Spread - Sandwich Spread
+466,G-SAR,Canned Goods - Sardines
+467,G-SAU,Canned Goods - Sausage
+468,G-SCN,Preserved Foods - Sweet Corn
+469,G-SEA,Seasoning - Ready Mix
+470,G-SMM,Snacks - Mamon
+471,G-SNA,Snacks - Chips
+472,G-SNT,Snacks - Nuts
+473,G-SOT,Noodles - Sotanghon
+474,G-SOU,Mixes - Soup
+475,G-SQU,Canned Goods - Squid
+476,G-SS,Condiments - Spaghetti Sauce
+477,G-SSE,Condiments - Soy Sauce
+478,G-SSG,Canned Goods - Sisig
+479,G-ST,Others - Straw
+480,G-SUG,Others - Sugar
+481,G-TPE,Condiments - Tomato Paste
+482,G-TSE,Condiments - Tomato Sauce
+483,G-TUN,Canned Goods - Tuna
+484,G-UBK,Flour - Bread Crumbs
+485,G-VIN,Condiments - Vinegar
+486,G-VT,Seasoning - Vetsin
+487,G-WA,Biscuits - Wafer
+488,G-XTB,Others - Trash Bag
+489,H-BAT,Hardware - Battery
+490,H-LIG,Hardware - Lighter
+491,L-GN,Liquor - Alcoholic Beverage
+492,L-LI,Liquor - Brandy
+494,L-WN,Liquor - Wine
+495,M-BAN,Medicine - Bandage
+496,M-FAD,Medicine - First Aid
+497,M-MCE,Medicine - Capsule
+498,M-MTT,Medicine - Tablet
+499,NAP-DP,Napkin - Diaper
+500,NAP-PL,Napkin - Panty Liner
+501,NAP-SN,Napkin - Sanitary Napkin
+502,PC-FW,Personal Care - Feminine Wash
+504,PC-MB,Personal Care - Shaver Blade
+505,PC-MW,Personal Care - Mouth Wash
+506,TT-HD,Toiletries - Hair Conditioner
+507,TT-SH,Toiletries - Shampoo
+508,G-RTDC,Beverages - Ready To Drink Choco.
+509,G-SS+,Condiments - Spaghetti Sauce+Pasta
+510,G-CSV,Condiments - Soy Sauce + Vinegar
+511,G-RTDM,Beverages - Ready To Drink Milk
+512,G-RTDY,Beverages - Yogurt Drink
+513,D-HHO,Household - Others
+514,G-BH,Noodles - Bihon
